@@ -1,3 +1,7 @@
+> **Moved to https://github.com/werserk/bb-plugins/tree/main/plugins/chat-width**
+> This repository is archived and no longer updated. Install with
+> `bb plugin install git:github.com/werserk/bb-plugins --plugin chat-width`.
+
 # Chat Width
 
 Choose your chat width. Save two presets or fill the pane.
